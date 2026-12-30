@@ -1,0 +1,25 @@
+Package: lsagroups
+Title: Compare Transitions Across Groups in Lag Sequential Analysis
+Version: 0.1.0
+Authors@R: c(
+    person("Jairo", "Rodríguez-Medina", email = "jairo.rodriguez.medina@uva.es", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-6466-5525")),
+    person("Antonio", "Hernández-Mendo", role = "aut", comment = c(ORCID = "0000-0002-0002-1325")))
+Description: Tests whether the association between two behaviors that follow one
+    another differs between groups. Each participant, dyad, or team receives one
+    score, the log odds ratio of the transition, and the scores are compared with
+    Welch's test, permutations of whole units, or paired tests. If codes cannot
+    repeat, the score is the parameter of the transition in the model of
+    quasi-independence, estimated with the bias reduction of Firth (1993)
+    <doi:10.1093/biomet/80.1.27>. Mixed models are available for units with few
+    events and for units that interact, such as teams that play each other. A
+    bilingual 'shiny' application (English and Spanish) recommends an analysis and
+    carries it out.
+License: GPL-3
+Encoding: UTF-8
+Language: en-US
+LazyData: true
+Depends: R (>= 4.1.0)
+Imports: lme4, stats, tools, utils
+Suggests: brglm2, bslib, ggplot2, jsonlite, shiny, testthat (>= 3.0.0)
+Config/testthat/edition: 3
+RoxygenNote: 7.3.1

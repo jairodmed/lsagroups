@@ -1,0 +1,17 @@
+"target","model","diff","se","p","sd_team_by_match","mean_sampling_var","residual_var_scores","p_holm"
+"lateral","scores, equal weight",-0.134,0.064,0.04,NA,0.131,0.124,0.08
+"lateral","scores, weighted by precision",-0.158,0.056,0.007,NA,0.131,0.124,0.027
+"lateral","logistic",-0.158,0.051,0.002,NA,0.131,0.124,0.008
+"lateral","logistic, team-by-match effect added",-0.156,0.051,0.002,0,0.131,0.124,0.009
+"backward","scores, equal weight",-0.231,0.093,0.016,NA,0.323,0.266,0.062
+"backward","scores, weighted by precision",-0.185,0.079,0.022,NA,0.323,0.266,0.044
+"backward","logistic",-0.23,0.086,0.007,NA,0.323,0.266,0.021
+"backward","logistic, team-by-match effect added",-0.229,0.085,0.007,0.065,0.323,0.266,0.021
+"forward","scores, equal weight",0.146,0.062,0.022,NA,0.155,0.129,0.067
+"forward","scores, weighted by precision",0.162,0.058,0.007,NA,0.155,0.129,0.027
+"forward","logistic",0.151,0.061,0.013,NA,0.155,0.129,0.026
+"forward","logistic, team-by-match effect added",0.149,0.061,0.014,0,0.155,0.129,0.029
+"shot","scores, equal weight",0.104,0.118,0.385,NA,0.754,0.521,0.385
+"shot","scores, weighted by precision",0.163,0.101,0.11,NA,0.754,0.521,0.11
+"shot","logistic",0.102,0.107,0.339,NA,0.754,0.521,0.339
+"shot","logistic, team-by-match effect added",0.098,0.108,0.36,0.003,0.754,0.521,0.36

@@ -1,0 +1,8 @@
+   N  n  wald   lrt singular
+  40 10 0.066 0.058    0.466
+ 200 10 0.084 0.070    0.016
+  40 30 0.066 0.061    0.159
+ 200 30 0.051 0.047    0.000
+SD among participants 0 : pooled log odds ratio 0.679 
+SD among participants 0.6 : pooled log odds ratio 0.725 
+SD among participants 1 : pooled log odds ratio 0.785 

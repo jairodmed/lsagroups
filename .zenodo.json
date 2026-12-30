@@ -1,0 +1,12 @@
+{
+  "title": "lsagroups: Compare Transitions Across Groups in Lag Sequential Analysis",
+  "upload_type": "software",
+  "description": "<p>R package that tests whether a transition between two behaviors is associated to a different degree in different groups. Each participant, dyad, or team receives one score, and the scores are compared with Welch's test, permutations of whole units, or paired tests. If codes cannot repeat, the score is taken from the model of quasi-independence with bias reduction. Mixed models are available for units with few events and for units that interact. The package includes a Shiny application, in English and Spanish, that recommends an analysis and carries it out.</p><p>The folder analysis contains the code and results of the simulations and examples of the article. The soccer data are not included: the function soccer_data() downloads them from the open data of StatsBomb, under its user agreement.</p>",
+  "creators": [
+    {"name": "Rodríguez-Medina, Jairo", "affiliation": "University of Valladolid", "orcid": "0000-0002-6466-5525"},
+    {"name": "Hernández-Mendo, Antonio", "affiliation": "University of Málaga", "orcid": "0000-0002-0002-1325"}
+  ],
+  "license": "GPL-3.0-only",
+  "language": "eng",
+  "keywords": ["lag sequential analysis", "group comparison", "systematic observation", "log odds ratio", "structural zeros", "quasi-independence", "R package", "Shiny"]
+}

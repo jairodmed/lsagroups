@@ -1,0 +1,6 @@
+                n pct_after pct_other     z   lor    se     Q   Qlow Qhigh
+distressed    455    43.182    28.315 3.259 0.654 0.202 0.316  0.129 0.482
+nondistressed 225    55.944    52.439 0.508 0.141 0.278 0.071 -0.199 0.330
+Difference 0.513, SE 0.344, 95% CI [-0.160, 1.187], z = 1.49, p = 0.135
+No three-way interaction: G2(1) = 2.23, p = 0.135
+Power with the nondistressed margins and the distressed odds ratio: 0.639 

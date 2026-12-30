@@ -1,0 +1,22 @@
+ N1  N2 sig_scores     m1     m2 count_1 totals_below_5 diff_mixed sig_mixed
+ 80 300      0.193 -0.389 -0.686   0.802          0.062      0.013      0.03
+ mixed_fits
+        400
+Difference with the fast and the default fit, four data sets:
+       fast default
+[1,] -0.213  -0.222
+[2,]  0.166   0.161
+[3,] -0.317  -0.325
+[4,]  0.173   0.163
+  N1  N2 sig_scores     m1     m2 count_1 totals_below_5 diff_mixed sig_mixed
+ 120 300      0.073 -0.553 -0.688   1.184          0.004        NaN       NaN
+ mixed_fits
+          0
+  N1  N2 sig_scores     m1     m2 count_1 totals_below_5 diff_mixed sig_mixed
+ 160 300      0.061 -0.615 -0.698   1.579              0        NaN       NaN
+ mixed_fits
+          0
+  N1  N2 sig_scores     m1     m2 count_1 totals_below_5 diff_mixed sig_mixed
+ 240 300      0.058 -0.668 -0.688   2.392              0        NaN       NaN
+ mixed_fits
+          0

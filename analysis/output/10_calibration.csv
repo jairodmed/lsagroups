@@ -1,0 +1,7 @@
+"condition","sd_team","sd_opponent","sd_match","sd_residual","welch","mixed"
+"lateral",0.117,0.137,0,0.352,0.08,0.044
+"backward",0.226,0.096,0.121,0.516,0.058,0.047
+"forward",0.167,0.026,0,0.359,0.039,0.034
+"shot",0,0.246,0.231,0.722,0.079,0.035
+"strong effect of the opponent",0.2,0.4,0,0.4,0.153,0.044
+"strong effect of the match",0.2,0,0.4,0.4,0.069,0.038

@@ -1,0 +1,28 @@
+A and B. low_totals: team-matches, of 256, with a row or column total below 5; no_score: those in which the target never occurred
+                lateral backward forward   shot
+diff             -0.134   -0.231   0.146  0.104
+low              -0.262   -0.417   0.021 -0.133
+high             -0.006   -0.045   0.271  0.340
+p                 0.040    0.016   0.022  0.385
+p_lrt             0.037    0.014   0.022  0.373
+sd_team           0.117    0.226   0.167  0.000
+sd_opponent       0.137    0.096   0.026  0.246
+sd_match          0.000    0.121   0.000  0.231
+sd_residual       0.352    0.516   0.359  0.722
+diff_logistic    -0.158   -0.230   0.151  0.102
+se_logistic       0.051    0.086   0.061  0.107
+p_logistic        0.002    0.007   0.013  0.339
+no_score          0.000    0.000   0.000  3.000
+low_totals        0.000    0.000   0.000 27.000
+p_holm            0.080    0.062   0.067  0.385
+p_lrt_holm        0.074    0.057   0.065  0.373
+p_logistic_holm   0.008    0.021   0.026  0.339
+
+C. Proportion of false positives (the first four rows use the standard deviations estimated in A)
+                              welch mixed
+lateral                       0.080 0.044
+backward                      0.058 0.047
+forward                       0.039 0.034
+shot                          0.079 0.035
+strong effect of the opponent 0.153 0.044
+strong effect of the match    0.069 0.038

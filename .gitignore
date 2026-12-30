@@ -1,0 +1,10 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+*.Rcheck/
+*.tar.gz
+# Data of StatsBomb: must not be redistributed
+analysis/data/
+analysis/output/03_team_scores.csv
+analysis/figures/statsbomb_logo.png

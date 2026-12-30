@@ -1,0 +1,26 @@
+Units: 64  with at least one zero count: 53  (up to 4 of 25 cells)
+Largest discrepancy between brglm2 and model_score(): 1.5e-07 
+
+	Welch Two Sample t-test
+
+data:  y[men] and y[!men]
+t = 4.0158, df = 61.958, p-value = 0.0001626
+alternative hypothesis: true difference in means is not equal to 0
+95 percent confidence interval:
+ 0.1127990 0.3364049
+sample estimates:
+  mean of x   mean of y 
+-0.04245802 -0.26705999 
+
+Ten units, without the events of one code (backward):
+                    code_kept code_removed model_score
+Men 2022 Argentina      0.036        0.036       0.036
+Men 2022 Australia     -0.572       -0.572      -0.572
+Men 2022 Belgium       -0.580       -0.580      -0.580
+Men 2022 Brazil         0.039        0.039       0.039
+Men 2022 Cameroon      -0.648       -0.648      -0.648
+Men 2022 Canada        -0.403       -0.403      -0.403
+Men 2022 Costa Rica    -0.863       -0.863      -0.863
+Men 2022 Croatia       -0.096       -0.096      -0.096
+Men 2022 Denmark       -0.438       -0.438      -0.438
+Men 2022 Ecuador       -0.312       -0.312      -0.312

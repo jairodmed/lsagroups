@@ -1,0 +1,63 @@
+A. Differences, men minus women
+   target                                model   diff    se     p
+  lateral                 scores, equal weight -0.134 0.064 0.040
+  lateral        scores, weighted by precision -0.158 0.056 0.007
+  lateral                             logistic -0.158 0.051 0.002
+  lateral logistic, team-by-match effect added -0.156 0.051 0.002
+ backward                 scores, equal weight -0.231 0.093 0.016
+ backward        scores, weighted by precision -0.185 0.079 0.022
+ backward                             logistic -0.230 0.086 0.007
+ backward logistic, team-by-match effect added -0.229 0.085 0.007
+  forward                 scores, equal weight  0.146 0.062 0.022
+  forward        scores, weighted by precision  0.162 0.058 0.007
+  forward                             logistic  0.151 0.061 0.013
+  forward logistic, team-by-match effect added  0.149 0.061 0.014
+     shot                 scores, equal weight  0.104 0.118 0.385
+     shot        scores, weighted by precision  0.163 0.101 0.110
+     shot                             logistic  0.102 0.107 0.339
+     shot logistic, team-by-match effect added  0.098 0.108 0.360
+ sd_team_by_match mean_sampling_var residual_var_scores p_holm
+               NA             0.131               0.124  0.080
+               NA             0.131               0.124  0.027
+               NA             0.131               0.124  0.008
+            0.000             0.131               0.124  0.009
+               NA             0.323               0.266  0.062
+               NA             0.323               0.266  0.044
+               NA             0.323               0.266  0.021
+            0.065             0.323               0.266  0.021
+               NA             0.155               0.129  0.067
+               NA             0.155               0.129  0.027
+               NA             0.155               0.129  0.026
+            0.000             0.155               0.129  0.029
+               NA             0.754               0.521  0.385
+               NA             0.754               0.521  0.110
+               NA             0.754               0.521  0.339
+            0.003             0.754               0.521  0.360
+
+B. Changes of action only. Teams that never used some code: 0 
+Mean score and difference if one code is removed from all the teams
+   target   removed   men women  diff
+  lateral      none -0.09  0.01 -0.10
+  lateral   forward -0.48 -0.38 -0.10
+  lateral  backward -0.05  0.15 -0.20
+  lateral set_piece -0.03  0.04 -0.07
+  lateral      shot  0.04  0.14 -0.10
+ backward      none -0.24 -0.02 -0.21
+ backward   forward -0.08 -0.09  0.00
+ backward   lateral -0.31 -0.09 -0.22
+ backward set_piece -0.27  0.01 -0.28
+ backward      shot -0.17  0.04 -0.21
+  forward      none -0.04 -0.27  0.22
+  forward  backward -0.28 -0.48  0.20
+  forward   lateral -0.37 -0.54  0.16
+  forward set_piece -0.09 -0.35  0.25
+  forward      shot  0.05 -0.19  0.24
+     shot      none  1.40  1.19  0.21
+     shot   forward  1.43  1.07  0.37
+     shot  backward  1.23  1.04  0.19
+     shot   lateral  1.68  1.53  0.15
+     shot set_piece  1.44  1.24  0.20
+
+Parameter of 0.7, expected frequencies, with every code and without code 3, 4, 5, or 6
+rest of the table under quasi-independence: 0.7 0.7 0.7 0.7 0.7 
+transition 1-3 associated as well:         0.008 0.7 -0.152 -0.104 -0.104 
