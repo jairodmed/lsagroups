@@ -1,6 +1,6 @@
 # lsagroups
 
-Compares transitions between groups after lag sequential analysis. It accompanies the article *Comparing Transitions Across Groups in Lag Sequential Analysis: A Practical Tutorial*. Version 0.1.0, not yet published.
+Compares transitions between groups after lag sequential analysis. It accompanies the article *Comparing Transitions Across Groups in Lag Sequential Analysis: A Practical Tutorial*. Version 0.1.0.
 
 ```r
 install.packages("lme4")                                   # needed
@@ -35,7 +35,17 @@ compare_encounters(soccer_data("match"), "recovery", "lateral", never = "set_pie
 
 The score for codes that cannot repeat is a methodological extension proposed in the article. Its validity depends on the information available and on the specification of the model.
 
-**Castellano.** Paquete que acompaña al artículo. Compara transiciones entre grupos tras un análisis secuencial. El ejemplo del fútbol no se incluye: `soccer_data()` descarga los datos de StatsBomb. `run_app()` abre la aplicación, en castellano y en inglés; `report_text(r, "es")` redacta el informe en castellano. La aplicación funciona en su ordenador y los datos no salen de él.
+**Castellano.** Paquete que acompaña al artículo. Compara transiciones entre grupos tras un análisis secuencial. El ejemplo del fútbol no se incluye: `soccer_data()` descarga los datos de StatsBomb. `run_app()` abre la aplicación, en castellano y en inglés; `report_text(r, "es")` redacta el informe en castellano. Con `run_app()`, la aplicación funciona en su ordenador y los datos no salen de él. En la versión web, el archivo se envía al servidor y se borra al cerrar la sesión.
+
+## Web version
+
+The folder `inst/app` can be served with Shiny Server once the package is installed on the server (R as administrator):
+
+```sh
+cp -r "$(Rscript -e 'cat(system.file("app", package = "lsagroups"))')" /srv/shiny-server/lsagroups
+```
+
+Under Shiny Server and ShinyProxy the application shows a notice about uploaded files and hides the soccer example. With another server, set the environment variable `LSAGROUPS_WEB=1` to obtain the same. The data of StatsBomb must not be offered on a public server.
 
 The folder `analysis` contains the code and results of the article.
 

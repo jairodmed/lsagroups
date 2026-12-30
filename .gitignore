@@ -8,3 +8,5 @@
 analysis/data/
 analysis/output/03_team_scores.csv
 analysis/figures/statsbomb_logo.png
+
+.DS_Store
